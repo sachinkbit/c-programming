@@ -13,5 +13,4 @@ int main()
     printf("fail\n");
  }
 return 0;
-} else if
-sachin kumar
+}
